@@ -1,0 +1,354 @@
+{
+  "screen": "home",
+  "version": 1,
+  "components": [
+    {
+      "type": "hero",
+      "id": "hero-skyline-ember",
+      "data": {
+        "title": "Skyline Ember",
+        "tagline": "When the city goes dark, one signal still burns.",
+        "backdropUrl": "https://picsum.photos/seed/skyline-ember-bg/1920/1080",
+        "action": {
+          "type": "navigate",
+          "target": "detail",
+          "params": {
+            "id": "skyline-ember",
+            "title": "Skyline Ember",
+            "tagline": "When the city goes dark, one signal still burns.",
+            "backdropUrl": "https://picsum.photos/seed/skyline-ember-bg/1920/1080",
+            "posterUrl": "https://picsum.photos/seed/skyline-ember/500/750",
+            "videoId": "bipbop-adv"
+          }
+        }
+      }
+    },
+    {
+      "type": "row",
+      "id": "row-trending",
+      "data": {
+        "title": "Trending Now",
+        "items": [
+          {
+            "type": "tile",
+            "id": "tile-glass-harbor",
+            "data": {
+              "title": "Glass Harbor",
+              "posterUrl": "https://picsum.photos/seed/glass-harbor/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "glass-harbor",
+                  "title": "Glass Harbor",
+                  "tagline": "A city built on water keeps its secrets deeper.",
+                  "backdropUrl": "https://picsum.photos/seed/glass-harbor-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/glass-harbor/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-midnight-atlas",
+            "data": {
+              "title": "Midnight Atlas",
+              "posterUrl": "https://picsum.photos/seed/midnight-atlas/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "midnight-atlas",
+                  "title": "Midnight Atlas",
+                  "tagline": "Every map has an edge. She's mapping past it.",
+                  "backdropUrl": "https://picsum.photos/seed/midnight-atlas-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/midnight-atlas/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-paperclip-protocol",
+            "data": {
+              "title": "The Paperclip Protocol",
+              "posterUrl": "https://picsum.photos/seed/paperclip-protocol/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "paperclip-protocol",
+                  "title": "The Paperclip Protocol",
+                  "tagline": "The smallest object in the building is the most classified.",
+                  "backdropUrl": "https://picsum.photos/seed/paperclip-protocol-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/paperclip-protocol/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-low-tide",
+            "data": {
+              "title": "Low Tide",
+              "posterUrl": "https://picsum.photos/seed/low-tide/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "low-tide",
+                  "title": "Low Tide",
+                  "tagline": "The water always gives something back.",
+                  "backdropUrl": "https://picsum.photos/seed/low-tide-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/low-tide/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-copper-orbit",
+            "data": {
+              "title": "Copper Orbit",
+              "posterUrl": "https://picsum.photos/seed/copper-orbit/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "copper-orbit",
+                  "title": "Copper Orbit",
+                  "tagline": "Six years out. One transmission left.",
+                  "backdropUrl": "https://picsum.photos/seed/copper-orbit-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/copper-orbit/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-hollow-fern",
+            "data": {
+              "title": "Hollow Fern",
+              "posterUrl": "https://picsum.photos/seed/hollow-fern/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "hollow-fern",
+                  "title": "Hollow Fern",
+                  "tagline": "The forest remembers every name spoken in it.",
+                  "backdropUrl": "https://picsum.photos/seed/hollow-fern-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/hollow-fern/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "row",
+      "id": "row-top-rated",
+      "data": {
+        "title": "Top Rated",
+        "items": [
+          {
+            "type": "tile",
+            "id": "tile-the-long-static",
+            "data": {
+              "title": "The Long Static",
+              "posterUrl": "https://picsum.photos/seed/long-static/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "long-static",
+                  "title": "The Long Static",
+                  "tagline": "Somewhere between two channels, she found a door.",
+                  "backdropUrl": "https://picsum.photos/seed/long-static-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/long-static/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-ninth-floor",
+            "data": {
+              "title": "Ninth Floor",
+              "posterUrl": "https://picsum.photos/seed/ninth-floor/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "ninth-floor",
+                  "title": "Ninth Floor",
+                  "tagline": "The elevator only stops there at night.",
+                  "backdropUrl": "https://picsum.photos/seed/ninth-floor-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/ninth-floor/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-salt-and-signal",
+            "data": {
+              "title": "Salt and Signal",
+              "posterUrl": "https://picsum.photos/seed/salt-and-signal/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "salt-and-signal",
+                  "title": "Salt and Signal",
+                  "tagline": "A lighthouse keeper picks up a frequency that shouldn't exist.",
+                  "backdropUrl": "https://picsum.photos/seed/salt-and-signal-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/salt-and-signal/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-quiet-machine",
+            "data": {
+              "title": "The Quiet Machine",
+              "posterUrl": "https://picsum.photos/seed/quiet-machine/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "quiet-machine",
+                  "title": "The Quiet Machine",
+                  "tagline": "It was built to listen. It learned to answer.",
+                  "backdropUrl": "https://picsum.photos/seed/quiet-machine-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/quiet-machine/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-amber-relay",
+            "data": {
+              "title": "Amber Relay",
+              "posterUrl": "https://picsum.photos/seed/amber-relay/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "amber-relay",
+                  "title": "Amber Relay",
+                  "tagline": "The last message takes forty years to arrive.",
+                  "backdropUrl": "https://picsum.photos/seed/amber-relay-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/amber-relay/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "row",
+      "id": "row-scifi",
+      "data": {
+        "title": "Sci-Fi Picks",
+        "items": [
+          {
+            "type": "tile",
+            "id": "tile-drift-catalog",
+            "data": {
+              "title": "Drift Catalog",
+              "posterUrl": "https://picsum.photos/seed/drift-catalog/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "drift-catalog",
+                  "title": "Drift Catalog",
+                  "tagline": "Every lost object in orbit has a story. She's cataloging all of them.",
+                  "backdropUrl": "https://picsum.photos/seed/drift-catalog-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/drift-catalog/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-second-horizon",
+            "data": {
+              "title": "Second Horizon",
+              "posterUrl": "https://picsum.photos/seed/second-horizon/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "second-horizon",
+                  "title": "Second Horizon",
+                  "tagline": "They found a second sunrise. It wasn't the sun.",
+                  "backdropUrl": "https://picsum.photos/seed/second-horizon-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/second-horizon/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-negative-space",
+            "data": {
+              "title": "Negative Space",
+              "posterUrl": "https://picsum.photos/seed/negative-space/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "negative-space",
+                  "title": "Negative Space",
+                  "tagline": "What's missing from the scan is the only clue.",
+                  "backdropUrl": "https://picsum.photos/seed/negative-space-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/negative-space/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          },
+          {
+            "type": "tile",
+            "id": "tile-borrowed-gravity",
+            "data": {
+              "title": "Borrowed Gravity",
+              "posterUrl": "https://picsum.photos/seed/borrowed-gravity/500/750",
+              "action": {
+                "type": "navigate",
+                "target": "detail",
+                "params": {
+                  "id": "borrowed-gravity",
+                  "title": "Borrowed Gravity",
+                  "tagline": "The station drifted for a decade before anyone noticed it was occupied.",
+                  "backdropUrl": "https://picsum.photos/seed/borrowed-gravity-bg/1920/1080",
+                  "posterUrl": "https://picsum.photos/seed/borrowed-gravity/500/750",
+                  "videoId": "bipbop-adv"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
